@@ -1,8 +1,8 @@
 // Samtalet: först ringer det, sedan pratar man.
 import { Text, TextInput } from 'react-native';
-import { Button } from '../Button';
-import { styles } from '../styles';
-import type { Match } from '../useMatch';
+import { Button } from './src/Button';
+import { styles } from './styles';
+import type { Match } from './useMatch';
 
 export function Call({ screen, setScreen, end, date, setDate }: Match) {
   // Inkommande samtal.

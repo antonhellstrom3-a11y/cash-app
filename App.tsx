@@ -1,11 +1,16 @@
 // Appens startpunkt: hämtar logiken och väljer vilken skärm som visas.
-import { ScrollView, Text } from 'react-native';
-import { useMatch } from './src/useMatch';
-import { styles } from './src/styles';
-import { Start } from './src/screens/Start';
-import { Booking } from './src/screens/Booking';
-import { Call } from './src/screens/Call';
-import { Result } from './src/screens/Result';
+import { useMatch } from './useMatch';
+import { styles } from './styles';
+import { Start } from './Start';
+import { Booking } from './Booking';
+import { Call } from './Call';
+import { Result } from './Result';
+
+// Web equivalents keep this screen usable without the react-native package.
+const ScrollView = ({ children, contentContainerStyle }: any) => (
+  <div style={contentContainerStyle}>{children}</div>
+);
+const Text = ({ children, style }: any) => <span style={style}>{children}</span>;
 
 export default function App() {
   // All information om matchningen och alla händelser.
